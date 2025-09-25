@@ -1,4 +1,4 @@
-## Hi there 👋
+## 👋 Hi, I'm Adavayya Charantimath.  
 
 <!--
 **AdavayyaC/AdavayyaC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,24 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+🎯 **Aspiring Software Engineer | Machine Learning & Web Development Enthusiast**
+---
+
+## 👨‍💻 About Me  
+- Passionate about solving real-world problems using **Machine Learning** and **Full-Stack Development**  
+- Interested in **Video Understanding, Object Detection, and Web Application Development**  
+- Strong foundation in **data structures, algorithms, and problem-solving**  
+- Enthusiastic learner, always exploring **cutting-edge technologies**  
+
+---
+
+
+
+## 🛠️ Technical Skills  
+
+**Programming Languages:** Python, C, C++  
+**Web Development:** HTML, CSS, JavaScript, React, Node.js, MySQL  
+**Machine Learning & AI:** PyTorch,Transformers  
+**Developer Tools:** Git, GitHub, Docker, Google Colab, Jupyter Notebook  
+
+---
