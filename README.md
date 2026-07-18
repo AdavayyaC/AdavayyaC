@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-🎯 **Aspiring Software Engineer | AI/ML & Web Development Enthusiast**
+🎯 **Aspiring Software Engineer | AI/ML  Engineer & Web Development Enthusiast**
 ---
 
 ## 👨‍💻 About Me  
